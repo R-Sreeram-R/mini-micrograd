@@ -1,6 +1,7 @@
 # Mini Micrograd
 
 A minimal autograd engine implementing backpropagation. Verified against PyTorch.
+Use python 3.10 for compatibility.  
 
 ## Install
 
