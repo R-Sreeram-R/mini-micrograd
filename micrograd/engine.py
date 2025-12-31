@@ -1,7 +1,7 @@
 """
 Core autograd engine implementing automatic differentiation over a scalar-valued computation graph.
 """
-
+import math
 class Value:
     """Stores a scalar value and its gradient."""
     
@@ -110,6 +110,3 @@ class Value:
         self.grad = 1.0
         for node in reversed(topo):
             node._backward()
-
-
-import math

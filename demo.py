@@ -1,4 +1,3 @@
-#/usr/bin/env python3
 """
 Test micrograd against PyTorch to verify correctness.
 """
